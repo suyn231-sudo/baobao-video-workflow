@@ -1,0 +1,8 @@
+{
+  "bgm_cues": [
+    {"src":"out/demo/take.wav","src_start":0,"out_start":0,"out_end":4,"normalize_lufs":-18,"rel_gain_db":-12}
+  ],
+  "sfx_cues": [
+    {"src":"out/demo/take.wav","src_start":1.1,"duration":0.32,"out_start":4.4,"target_active_rms_db":-24}
+  ]
+}

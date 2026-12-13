@@ -1,0 +1,160 @@
+{
+  "baseline": {
+    "output": "v1.mov",
+    "units": [
+      {
+        "id": "A",
+        "start": 0,
+        "end": 150,
+        "key": "d1d11d49dc7949536415985efaccc71e5c3ae602c532c3eb0199206874614730",
+        "status": "render",
+        "seconds": 1.1027
+      },
+      {
+        "id": "B",
+        "start": 150,
+        "end": 294,
+        "key": "1179b64bfbee6174f4983fba6433dcac0ba1814ec8248aeb39a9d08548b5ebe5",
+        "status": "render",
+        "seconds": 1.1332
+      },
+      {
+        "id": "C",
+        "start": 294,
+        "end": 480,
+        "key": "a4d517984c4a21f09843e3c9b96137816f9181fe1991a005065c19432ca33c3b",
+        "status": "render",
+        "seconds": 1.5106
+      }
+    ],
+    "seconds": 5.1939
+  },
+  "local": {
+    "output": "v2.mov",
+    "units": [
+      {
+        "id": "A",
+        "start": 0,
+        "end": 150,
+        "key": "d1d11d49dc7949536415985efaccc71e5c3ae602c532c3eb0199206874614730",
+        "status": "reuse",
+        "seconds": 0.0106
+      },
+      {
+        "id": "B",
+        "start": 150,
+        "end": 294,
+        "key": "507dc65fb822615a4ac0ac7f90c2ca1e12ab697953a1c628a8300657728f381d",
+        "status": "render",
+        "seconds": 1.1163
+      },
+      {
+        "id": "C",
+        "start": 294,
+        "end": 480,
+        "key": "a4d517984c4a21f09843e3c9b96137816f9181fe1991a005065c19432ca33c3b",
+        "status": "reuse",
+        "seconds": 0.0157
+      }
+    ],
+    "seconds": 2.5812
+  },
+  "cold": {
+    "output": "cold.mov",
+    "units": [
+      {
+        "id": "A",
+        "start": 0,
+        "end": 150,
+        "key": "d1d11d49dc7949536415985efaccc71e5c3ae602c532c3eb0199206874614730",
+        "status": "render",
+        "seconds": 1.1021
+      },
+      {
+        "id": "B",
+        "start": 150,
+        "end": 294,
+        "key": "507dc65fb822615a4ac0ac7f90c2ca1e12ab697953a1c628a8300657728f381d",
+        "status": "render",
+        "seconds": 1.097
+      },
+      {
+        "id": "C",
+        "start": 294,
+        "end": 480,
+        "key": "a4d517984c4a21f09843e3c9b96137816f9181fe1991a005065c19432ca33c3b",
+        "status": "render",
+        "seconds": 1.516
+      }
+    ],
+    "seconds": 5.223
+  },
+  "checks": {
+    "changed_range": [
+      150,
+      293
+    ],
+    "changed": 144,
+    "unchanged": 336,
+    "distinct_frames": 411,
+    "cold_match": true,
+    "pcm_sha256": "be5f7e8e9a9e11de2cc348536471b5ae15e5a2a5fce9891ccd6e69783482f6ae"
+  },
+  "qa": {
+    "master": {
+      "width": 960,
+      "height": 540,
+      "fps": 60.0,
+      "frames": 480,
+      "seconds": 8.0,
+      "audio_seconds": 8.0,
+      "lufs": -15.45,
+      "peak_dbtp": -4.51,
+      "sar": "1:1",
+      "bars": {
+        "source": "master.mp4",
+        "start": 0,
+        "length": 8.0,
+        "stream": {
+          "width": 960,
+          "height": 540,
+          "r_frame_rate": "60/1",
+          "side_data_list": [
+            {}
+          ]
+        },
+        "boxes": {
+          "960:540:0:0": 478
+        },
+        "black_reports": []
+      }
+    },
+    "preview": {
+      "width": 480,
+      "height": 270,
+      "fps": 60.0,
+      "frames": 480,
+      "seconds": 8.0,
+      "audio_seconds": 8.0,
+      "lufs": -15.45,
+      "peak_dbtp": -4.51,
+      "sar": "1:1",
+      "bars": {
+        "source": "preview.mp4",
+        "start": 0,
+        "length": 8.0,
+        "stream": {
+          "width": 480,
+          "height": 270,
+          "r_frame_rate": "60/1"
+        },
+        "boxes": {
+          "480:270:0:0": 478
+        },
+        "black_reports": []
+      }
+    },
+    "suspect_frames": []
+  },
+  "preview_sha256": "10ffff175b2ff7c97a99a664eeb5962bd5fd5d410faa744f2b07b8cb0d46169f"
+}

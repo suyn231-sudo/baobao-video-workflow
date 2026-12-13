@@ -1,0 +1,8 @@
+{
+  "fps": 60, "width": 960, "height": 540,
+  "shots": [
+    {"id":"A","input":"plate.mp4","start":0,"frames":150,"title":"连跳两次","caption":"这道悬崖，我试了三次。"},
+    {"id":"B","input":"plate.mp4","start":150,"frames":144,"title":"落地","caption":"然后，我往左看了一眼。"},
+    {"id":"C","input":"plate.mp4","start":294,"frames":186,"title":"镜头向左","caption":""}
+  ]
+}

@@ -1,49 +1,35 @@
 # 宝宝的视频工作流
 
-把你脑子里的那条视频讲给 AI 听。你决定观众看完要记住什么，AI 自己想办法做到。
+你说想讲什么，AI 跟你核事实、改稿、排镜头；录音和素材到位后，本机工具负责对齐、剪辑、合成和检查。
 
-## 一句话开始
+**先看 [8 秒有声样片](sample/preview.mp4)** · [它是怎样剪出来的](sample/制作单.txt) · [直接换自己的素材](docs/工坊.md)
 
-把这段话发给你常用的 AI，括号里的内容换成自己的：
+## 给 AI 一句话
 
-> 我想让［谁］看完后［记住什么］。手头有［素材或参考］。这次请做到［交付物］，保留［我喜欢的部分］。其他你来定。
+把这个文件夹交给能读本地文件的 AI，再告诉它：
 
-只想试一试？下面这句就够了：
+> 先读 AGENTS.md。我想让［谁］看完后［记住什么］。手头有［原稿、录音或素材］。保留［不想动的部分］，这次做到［交付物］。没有授权就不付费、不发布。
 
-> 给没玩过这款游戏的人看。我录了三次跳崖，第三次才发现旁边有楼梯。帮我写两句开场，别提前揭底。
+只用文字工具也可以从 [选题、改稿与分镜提示](docs/提示与分线.md) 开始。**你定观点、剪点与验收；AI 负责查证、提案和执行授权修改。** 录音、素材权利与真实观看仍要有人把关。
 
-一个可能的开场：
+## 从零跑一次
 
-> 这道悬崖，我试了三次。第三次落地的时候，我才想起来把镜头往左转一点。
+Windows 下安装 [Git](https://git-scm.com/downloads)、[Python 3.11](https://www.python.org/downloads/)、[Node.js 24 LTS](https://nodejs.org/) 和带 ffprobe、libass、libx264 的 [FFmpeg 完整版](https://ffmpeg.org/download.html)。用支持硬链接的本地目录和中文字体。PowerShell 依次执行（已下载并打开项目目录可跳过前两行）：
 
-## 接着做，不用重来
+~~~powershell
+git clone https://github.com/suyn231-sudo/baobao-video-workflow.git
+cd baobao-video-workflow
+py -3.11 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+npm.cmd ci
+npm.cmd run browser
+.\.venv\Scripts\python.exe -X utf8 tools/demo.py
+~~~
 
-**你说**：“第二句太长，短一点。第一句别动。”
+首次安装需要联网下载依赖和渲染浏览器。样片无需账号、API 或语音模型，从自绘动画和程序音效生成，**没有使用真人配音**。重跑请给新目录，例如在最后一行末尾加 `out/second`。
 
-**AI 交回**：
+- 到 `out/demo/delivery` 看原画、批注预览、章节、接缝图和检测结果。上一级有三种封面、字幕、剪辑表和缓存记录。
+- 打开 `npm.cmd run studio` 改动画层；或[只改第二句](docs/工坊.md#1-先试一处局改)。[实跑记录](sample/evidence.json)：480 帧里仅第 150–293 帧变化，另两段复用，结果与冷缓存全渲一致。
+- [真人口播、透明角色、混音和局改](docs/工坊.md) · [制作 AI](.agents/skills/video-production/SKILL.md) · [审片 AI](.agents/skills/video-review/SKILL.md) · [项目表单](templates)
 
-> 这道悬崖，我试了三次。然后，我往左看了一眼。
-
-**你说**：“用这版剪个开头。前两次快切，第三次留原声。”
-
-**剪辑思路**：前两跳各切在落地那一刻。第三跳让落地声响完，接第二句。说到“左”时镜头转过去，楼梯入画，停一拍。笑点留给观众自己发现。
-
-给能剪辑的 AI 接上原片，就能按这段话继续做。只有文字工具时，把这段交给剪辑师也行。
-
-## 换人接手，只留一行
-
-> 用哪一版 · 哪些已经满意 · 接下来只改哪里
-
-例如：用第二版开场，口播已定，只调楼梯出现的时机。先给我预览。
-
-已有成品就沿用，局部修改只检查受影响的片段和衔接。付费生成和公开发布要有创作者明确授权。
-
----
-
-## 使用许可
-
-本文与示例由 [suyn231-sudo](https://github.com/suyn231-sudo/baobao-video-workflow) 创作，采用 [CC BY-NC-SA 4.0（署名—非商业性使用—相同方式共享）](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)。
-
-**未经另行授权，不得把本文或示例拿去售卖、打包进付费资料或用于其他商业目的。**
-
-欢迎非商业转载和改编。分享时请注明作者与出处，附上许可链接；有修改请标明，分享改编版时请沿用相同许可或兼容许可。
+原创内容采用 [CC BY-NC-SA 4.0](LICENSE)，署名 [suyn231-sudo](https://github.com/suyn231-sudo/baobao-video-workflow)，仅限非商业使用，改编分享须注明修改并相同方式共享。[外部工具和素材各有许可](THIRD_PARTY.md)。

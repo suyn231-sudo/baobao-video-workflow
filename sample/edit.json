@@ -1,0 +1,7 @@
+{
+  "source_wav": "out/demo/take.wav",
+  "edit_segments": [
+    {"start":0,"end":2.5,"label":"两次快切"},
+    {"start":2.5,"end":8,"label":"第三跳及揭底"}
+  ]
+}

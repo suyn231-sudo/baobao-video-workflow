@@ -1,0 +1,6 @@
+{
+  "source_wav":"out/demo/take.wav",
+  "source_mov":"out/sticker.mov",
+  "avatar":{"crop":{"x":0,"y":0,"w":240,"h":240},"target_height":96},
+  "edit_segments":[{"start":0,"end":2.5},{"start":2.5,"end":8}]
+}

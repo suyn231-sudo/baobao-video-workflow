@@ -1,0 +1,15 @@
+node_modules/
+__pycache__/
+.venv/
+.env*
+out/
+work/
+public/
+src/timing/
+tools/render_log.csv
+*.wav
+*.mp3
+*.mov
+*.mp4
+!sample/preview.mp4
+*_时间轴.json

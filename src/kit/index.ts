@@ -1,0 +1,10 @@
+// 零件库入口：import {Shot, Spotlight, ...} from './kit';
+export * from './base';
+export * from './timing';
+export * from './Scene';
+export * from './Shot';
+export * from './Pointer';
+export * from './Label';
+export * from './Text';
+export * from './Brand';
+export * from './Paper';

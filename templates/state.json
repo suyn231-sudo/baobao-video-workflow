@@ -1,0 +1,21 @@
+{
+  "project": null,
+  "editor": null,
+  "phase": "intake",
+  "current_shot": null,
+  "version": null,
+  "locked_master": null,
+  "changes": [],
+  "checks": {
+    "facts": "pending",
+    "technical": "pending",
+    "seams": "pending",
+    "realtime": "pending"
+  },
+  "approval": {
+    "explicit": false,
+    "version": null,
+    "scope": null
+  },
+  "publish": false
+}
